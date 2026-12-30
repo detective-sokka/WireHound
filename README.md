@@ -1,5 +1,7 @@
 # WireHound
 
+<img src="./WireHound.jpeg" alt="WireHound dog logo" width="240">
+
 WireHound is a small packet analyzer for learning C++ networking and multithreading. Its goal is to make live TCP and UDP traffic easy to inspect and show how each packet relates to the seven layers of the OSI model.
 
 ## Technology
